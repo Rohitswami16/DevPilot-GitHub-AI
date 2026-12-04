@@ -1,0 +1,23 @@
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+
+# Java
+**/target/
+*.log
+
+# Node.js
+**/node_modules/
+**/.next/
+**/out/
+
+# IDE and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Build files
+**/build/
+**/coverage/
